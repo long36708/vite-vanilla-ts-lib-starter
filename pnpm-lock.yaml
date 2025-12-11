@@ -7,6 +7,9 @@ settings:
 importers:
   .:
     devDependencies:
+      "@akryum/sheep":
+        specifier: ^0.5.2
+        version: 0.5.2
       "@commitlint/cli":
         specifier: ^20.2.0
         version: 20.2.0(@types/node@24.10.2)(typescript@5.9.3)
@@ -96,6 +99,13 @@ importers:
         version: 3.2.4(@types/node@24.10.2)(jiti@2.6.1)(yaml@2.8.2)
 
 packages:
+  "@akryum/sheep@0.5.2":
+    resolution:
+      {
+        integrity: sha512-cEsQN8W5IL0gbPD9TDve2+2tCf6yq9xWLEYzNa6RyBTc6T2HxFtAc+n7kj8DkQ649ankAN9W3/AxXahI3pHF4g==,
+      }
+    hasBin: true
+
   "@ampproject/remapping@2.3.0":
     resolution:
       {
@@ -3875,6 +3885,8 @@ packages:
     engines: { node: ">=12.20" }
 
 snapshots:
+  "@akryum/sheep@0.5.2": {}
+
   "@ampproject/remapping@2.3.0":
     dependencies:
       "@jridgewell/gen-mapping": 0.3.13
